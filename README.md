@@ -118,7 +118,7 @@ NEW_PAGES=plots,bill php -S 127.0.0.1:8000 public/index.php
 
 Open <http://127.0.0.1:8000/plots> and <http://127.0.0.1:8000/bill?member=1>. Leave out `NEW_PAGES` to see the old code serve the same pages.
 
-Last local run, 26 December 2026: 34 tests on MariaDB 10.11 and 11.4 and on MySQL 8.0 and 8.4, with PHP 8.3, 8.4 and 8.5, though not in every combination. All 13 deliberate defects were noticed. The steps of the GitHub Actions workflow were run in containers with the program `act`, for PHP 8.3, 8.4 and 8.5. The workflow has not run on GitHub itself.
+Last local run, 26 December 2026: 34 tests on MariaDB 10.11 and 11.4 and on MySQL 8.0 and 8.4, with PHP 8.3, 8.4 and 8.5, though not in every combination. All 13 deliberate defects were noticed. The steps of the GitHub Actions workflow were run in containers with the program `act`, for PHP 8.3, 8.4 and 8.5. On 26 December 2026 the workflow also passed on GitHub in all six combinations of PHP 8.3, 8.4 and 8.5 with MariaDB 11.4 and MySQL 8.4.
 
 ## Limits
 
