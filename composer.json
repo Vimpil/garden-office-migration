@@ -1,0 +1,12 @@
+{
+    "name": "vimpil/garden-office-migration",
+    "description": "Taking over an old PHP application: recorded behavior, page-by-page replacement, and a schema change while old and new code run together.",
+    "type": "project",
+    "license": "MIT",
+    "require": { "php": ">=8.3", "ext-mysqli": "*", "ext-pdo_mysql": "*" },
+    "require-dev": { "ext-curl": "*", "ext-dom": "*", "phpstan/phpstan": "^2.1", "phpunit/phpunit": "^11.5" },
+    "autoload": { "psr-4": { "Garden\\": "new/" } },
+    "autoload-dev": { "psr-4": { "Garden\\Tests\\": "tests/" } },
+    "scripts": { "test": "phpunit", "analyse": "phpstan analyse", "sabotage": "@php tests/sabotage.php" },
+    "config": { "sort-packages": true }
+}

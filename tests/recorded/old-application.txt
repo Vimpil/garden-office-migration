@@ -1,0 +1,133 @@
+=== all plots
+200
+Plots
+| 1 | 251.3 m2 | Ada Vogel since 24.03.2011 | water,shed
+| 2 | 310.5 m2 | Ben Oduya since 1.5.2019 | water, shed
+| 3 | 100.0 m2 | Cleo Marsh since spring | power,power
+| 4 | 99.9 m2 | free | 
+| 5 | 180.0 m2 | Finn O'Hara since 02.01.2020 | 
+| 6 | 420.0 m2 | Finn O'Hara since 15.06.2021 | water,shed,power
+| 7 | 75.5 m2 | Dora Lind since 01.01.1998 | bees
+7 plots, 1 free
+
+=== search by name
+200
+Plots
+| 1 | 251.3 m2 | Ada Vogel since 24.03.2011 | water,shed
+1 plots, 0 free
+
+=== search by extra
+200
+Plots
+| 1 | 251.3 m2 | Ada Vogel since 24.03.2011 | water,shed
+| 2 | 310.5 m2 | Ben Oduya since 1.5.2019 | water, shed
+| 6 | 420.0 m2 | Finn O'Hara since 15.06.2021 | water,shed,power
+3 plots, 0 free
+
+=== search with a wildcard
+200
+Plots
+| 2 | 310.5 m2 | Ben Oduya since 1.5.2019 | water, shed
+| 3 | 100.0 m2 | Cleo Marsh since spring | power,power
+| 6 | 420.0 m2 | Finn O'Hara since 15.06.2021 | water,shed,power
+3 plots, 0 free
+
+=== search with an apostrophe
+200
+Plots
+Database error
+
+=== bill with discount
+200
+Bill 2026
+Ada Vogel
+| Plot 1 | 87.96
+| water | 18.50
+| shed | 12.00
+| Long membership | -11.85
+| Total | 106.61
+
+=== bill in the first year with discount
+200
+Bill 2021
+Ada Vogel
+| Plot 1 | 87.96
+| water | 18.50
+| shed | 12.00
+| Long membership | -11.85
+| Total | 106.61
+
+=== bill in the last year without discount
+200
+Bill 2020
+Ada Vogel
+| Plot 1 | 87.96
+| water | 18.50
+| shed | 12.00
+| Total | 118.46
+
+=== bill for a date without leading zeros
+200
+Bill 2026
+Ben Oduya
+| Plot 2 | 107.94
+| water | 18.50
+| Long membership | -12.64
+| Total | 113.80
+
+=== bill for two plots
+200
+Bill 2026
+Finn O'Hara
+| Plot 5 | 63.00
+| Plot 6 | 138.60
+| water | 18.50
+| shed | 12.00
+| power | 24.90
+| Total | 257.00
+
+=== bill for a member who typed only a year
+500
+Bill 2026
+Dora Lind
+| Plot 7 | 26.43
+
+=== bill without plots
+200
+Bill 2026
+Emil Roth
+No plots
+
+=== bill for nobody
+200
+Bill 2026
+
+No plots
+
+=== rent a free plot
+200
+Rent a plot
+Plot 4 saved
+
+=== rent a plot that is taken
+200
+Rent a plot
+Plot 5 saved
+
+=== rent an unknown plot
+200
+Rent a plot
+No such plot
+
+=== all plots afterwards
+200
+Plots
+| 1 | 251.3 m2 | Ada Vogel since 24.03.2011 | water,shed
+| 2 | 310.5 m2 | Ben Oduya since 1.5.2019 | water, shed
+| 3 | 100.0 m2 | Cleo Marsh since spring | power,power
+| 4 | 99.9 m2 | Emil Roth since 01.04.2026 | water
+| 5 | 180.0 m2 | Ada Vogel since 1.4.2026 | power
+| 6 | 420.0 m2 | Finn O'Hara since 15.06.2021 | water,shed,power
+| 7 | 75.5 m2 | Dora Lind since 01.01.1998 | bees
+7 plots, 0 free
+

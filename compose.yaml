@@ -1,0 +1,14 @@
+# A local database for the tests. The passwords are for this container only.
+services:
+  database:
+    image: mariadb:11.4
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_USER: garden
+      MARIADB_PASSWORD: garden
+      MARIADB_DATABASE: garden_test
+    ports: ["127.0.0.1:3306:3306"]
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 2s
+      retries: 30

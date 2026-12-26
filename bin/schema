@@ -1,0 +1,45 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+use Garden\Connection;
+use Garden\Migration;
+
+require __DIR__ . '/../vendor/autoload.php';
+
+$migration = new Migration(Connection::fromEnvironment());
+$command = $argv[1] ?? '';
+
+try {
+    switch ($command) {
+        case 'stage':
+            break;
+        case 'expand':
+        case 'backfill':
+        case 'switch':
+        case 'back':
+            $migration->$command();
+            break;
+        case 'verify':
+            $result = $migration->verify();
+            foreach ($result as $kind => $lines) {
+                echo implode("\n  ", [count($lines) . " $kind", ...$lines]), "\n";
+            }
+            exit($result['differences'] === [] ? 0 : 1);
+        case 'contract':
+            if (($argv[2] ?? '') !== '--old-code-is-retired') {
+                fwrite(STDERR, "This removes the columns of the old code and cannot be undone. Add --old-code-is-retired if that is true.\n");
+                exit(2);
+            }
+            $migration->contract();
+            break;
+        default:
+            fwrite(STDERR, "Usage: bin/schema stage | expand | backfill | verify | switch | back | contract --old-code-is-retired\n");
+            exit(2);
+    }
+    echo 'Stage: ', $migration->stage(), "\n";
+} catch (RuntimeException | LogicException $error) {
+    fwrite(STDERR, $error->getMessage() . "\n");
+    exit(1);
+}
