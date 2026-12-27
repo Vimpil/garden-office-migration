@@ -1,5 +1,7 @@
 # Garden office migration
 
+[![tests](https://github.com/Vimpil/garden-office-migration/actions/workflows/tests.yml/badge.svg)](https://github.com/Vimpil/garden-office-migration/actions/workflows/tests.yml)
+
 Taking over an old PHP application without stopping it: its behavior is recorded, its pages are replaced one at a time, and its database is restructured **while the old and the new code are both in use**.
 
 **Demonstration project.** The garden association, its application and its data are invented. The "old" application was written for this project, in the style of its time, to have something realistic to replace. Nothing here was built for a client or ran in production.
