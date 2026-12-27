@@ -140,3 +140,7 @@ Last local run, 26 December 2026: 34 tests on MariaDB 10.11 and 11.4 and on MySQ
 The methods are public knowledge: [characterization tests](https://en.wikipedia.org/wiki/Characterization_test), the [strangler fig](https://martinfowler.com/bliki/StranglerFigApplication.html) and [parallel change](https://martinfowler.com/bliki/ParallelChange.html).
 
 [MIT license](LICENSE)
+
+## License
+
+[MIT](LICENSE)
